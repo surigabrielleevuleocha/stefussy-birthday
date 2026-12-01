@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A little something for you</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@1,500&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="deck">
+
+  <!-- Slide 1: envelope -->
+  <section class="slide slide-home active" id="s1" data-level="0">
+    <div class="frame" aria-hidden="true"></div>
+    <div class="decor" data-theme="home" aria-hidden="true"></div>
+    <main class="stage">
+      <h1 class="home-title">Happy birthday!</h1>
+      <div class="envelope" id="envelope">
+        <span class="letter"></span>
+        <span class="pocket"></span>
+        <span class="flap"></span>
+        <button type="button" class="seal" id="seal" aria-label="Click the seal to open"></button>
+      </div>
+      <p class="hint">Click the seal to open</p>
+    </main>
+  </section>
+
+  <!-- Slide 2: photo -->
+  <section class="slide slide-photo" id="s2" data-level="1">
+    <div class="decor" data-theme="photo" aria-hidden="true"></div>
+    <main class="stage">
+      <p class="date">2nd December 2026</p>
+      <h1 class="big"><em>Happy birthday Stefussy!</em></h1>
+      <p class="wish">I hope this little gift will make you happy</p>
+      <button type="button" class="btn" data-go="s3">Click here</button>
+    </main>
+  </section>
+
+  <!-- Slide 3: the three gifts -->
+  <section class="slide slide-gifts" id="s3" data-level="2">
+    <div class="decor" data-theme="gifts" aria-hidden="true"></div>
+    <main class="stage">
+      <h1 class="big glow"><em>These are for you</em></h1>
+      <div class="hub">
+        <button type="button" class="hub-item" data-go="s4" style="--c:#FF2BD6">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="52" height="36" rx="5"/><path class="cutl" d="M8 18l24 18 24-18" stroke-width="3"/></svg>
+          <span>Notes</span>
+        </button>
+        <button type="button" class="hub-item" data-go="s5" style="--c:#00F0FF">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="10" width="52" height="44" rx="5"/><circle class="cut" cx="22" cy="26" r="5"/><path class="cut" d="M10 50l16-16 10 10 8-8 10 14z"/></svg>
+          <span>Gallery</span>
+        </button>
+        <button type="button" class="hub-item" data-go="s6" style="--c:#B6FF00">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="34" width="44" height="20" rx="4"/><rect x="16" y="22" width="32" height="14" rx="4" opacity=".9"/><rect x="30" y="10" width="4" height="12"/><path d="M32 2c3 4 3 6 0 8-3-2-3-4 0-8z"/></svg>
+          <span>Cake</span>
+        </button>
+      </div>
+    </main>
+  </section>
+
+  <!-- Slide 4: 20 little envelopes -->
+  <section class="slide slide-gifts" id="s4" data-level="3">
+    <div class="decor" data-theme="gifts" aria-hidden="true"></div>
+    <button type="button" class="back" data-go="s3">&larr; Back</button>
+    <main class="stage">
+      <h2 class="small-title"><em>Psst&hellip; 20 secret love notes for you 💌</em></h2>
+      <p class="sub-hint" id="counter">0 of 20 secrets found</p>
+      <div class="env-grid" id="envGrid"></div>
+    </main>
+  </section>
+
+  <!-- Slide 5: gallery, styled like a Google image search -->
+  <section class="slide slide-search" id="s5" data-level="3">
+    <button type="button" class="back" data-go="s3">&larr; Back</button>
+    <main class="stage">
+      <div class="g-wrap">
+        <div class="g-logo" role="img" aria-label="Google"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></div>
+        <div class="g-bar">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="#9aa0a6" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>
+          <span class="g-q"><span id="gQuery" data-text="stefussy birthday photos">stefussy birthday photos</span><span class="caret"></span></span>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="#8ab4f8" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="#8ab4f8" aria-hidden="true"><path d="M9 3L7.2 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9zm3 15a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/></svg>
+        </div>
+        <nav class="g-tabs" aria-hidden="true"><span>All</span><span class="on">Images</span><span>Videos</span><span>News</span><span>Maps</span></nav>
+        <p class="g-stats">About 9 results (0.42 seconds)</p>
+        <p class="g-did">Showing results for <b>my favourite person</b></p>
+        <!-- Add more photos: put them in the images folder and copy a <figure> -->
+        <div class="gallery">
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 1 bigger"><img src="images/photo1.jpeg" alt="A childhood photo" loading="lazy"><figcaption><b>Memory #1</b><small>stefussy.love</small></figcaption></figure>
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 2 bigger"><img src="images/photo2.jpeg" alt="Black and white curls selfie" loading="lazy"><figcaption><b>Memory #2</b><small>stefussy.love</small></figcaption></figure>
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 3 bigger"><img src="images/photo3.jpeg" alt="Red bob in a white top" loading="lazy"><figcaption><b>Memory #3</b><small>stefussy.love</small></figcaption></figure>
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 4 bigger"><img src="images/photo4.jpeg" alt="Night-time group selfie" loading="lazy"><figcaption><b>Memory #4</b><small>stefussy.love</small></figcaption></figure>
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 5 bigger"><img src="images/photo5.jpeg" alt="Two of you in yellow and purple print" loading="lazy"><figcaption><b>Memory #5</b><small>stefussy.love</small></figcaption></figure>
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 6 bigger"><img src="images/photo6.jpeg" alt="Selfie with the girls" loading="lazy"><figcaption><b>Memory #6</b><small>stefussy.love</small></figcaption></figure>
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 7 bigger"><img src="images/photo7.jpeg" alt="Glasses selfie with a friend" loading="lazy"><figcaption><b>Memory #7</b><small>stefussy.love</small></figcaption></figure>
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 8 bigger"><img src="images/photo8.jpeg" alt="Kiss, marry, friend filter" loading="lazy"><figcaption><b>Memory #8</b><small>stefussy.love</small></figcaption></figure>
+        <figure class="ph has" tabindex="0" role="button" aria-label="View photo 9 bigger"><img src="images/photo9.jpeg" alt="Hugging a friend" loading="lazy"><figcaption><b>Memory #9</b><small>stefussy.love</small></figcaption></figure>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <!-- Slide 6: cake -->
+  <section class="slide slide-gifts" id="s6" data-level="3">
+    <div class="decor" data-theme="gifts" aria-hidden="true"></div>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <button type="button" class="back" data-go="s3">&larr; Back</button>
+    <main class="stage">
+      <h2 class="small-title"><em id="cakeMsg">Make a wish...</em></h2>
+      <svg class="cake" id="cake" viewBox="0 0 200 170" role="img" aria-label="Birthday cake with one candle">
+        <rect x="96" y="58" width="8" height="34" rx="3" fill="#fff"/>
+        <g class="flame"><path d="M100 22c10 12 9 22 0 28-9-6-10-16 0-28z" fill="#FFE600"/><path d="M100 34c4 6 4 10 0 13-4-3-4-7 0-13z" fill="#FF2BD6"/></g>
+        <rect x="40" y="86" width="120" height="30" rx="10" fill="#FF2BD6"/>
+        <rect x="30" y="112" width="140" height="22" rx="8" fill="#00F0FF"/>
+        <rect x="18" y="130" width="164" height="34" rx="12" fill="#9D4DFF"/>
+      </svg>
+      <button type="button" class="btn" id="blow">Blow out the candle</button>
+    </main>
+  </section>
+
+  <!-- Photo viewer -->
+  <div class="modal lightbox" id="lightbox" hidden>
+    <button type="button" class="light-close" id="lightClose" aria-label="Close photo">&times;</button>
+    <img id="lightImg" alt="">
+  </div>
+
+  <!-- Note pop-up -->
+  <div class="modal" id="noteModal" hidden>
+    <div class="note-card" role="dialog" aria-modal="true" aria-label="A note for you">
+      <p id="noteText"></p>
+      <button type="button" class="btn small" id="noteClose">Close</button>
+    </div>
+  </div>
+
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
